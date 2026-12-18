@@ -16,7 +16,7 @@ export default function BookCallSection({ id }: { id?: string }) {
                             Speak to a coach to see if you&apos;re the right <span className="accent-serif">fit</span>
                         </h2>
                         <p className="text-[15px] md:text-[17px] font-sans font-normal text-[#9CA1B2] leading-relaxed max-w-[38em] text-balance">
-                            Why $10k? One payout can be luck. <strong className="font-medium text-white">$10k in payouts means your trading is consistent, not a fluke.</strong> That&apos;s the bar we hold ourselves to.
+                            Why $10k? One payout can be luck. <strong className="font-medium text-white">$10k in payouts means your trading is actually consistent.</strong> That&apos;s the bar we hold ourselves to.
                         </p>
                     </div>
                 </ScrollFadeIn>
