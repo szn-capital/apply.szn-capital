@@ -31,7 +31,7 @@ export default function Hero({ subtitle, vimeoId }: HeroProps) {
 
             <ContentContainer size="wide" className="relative z-10 mt-4 mb-8 text-center px-4">
                 <h1 className="mx-auto max-w-[20em] text-[34px] leading-[1.15] sm:text-[44px] lg:text-[52px] lg:leading-[1.12] font-sans font-medium text-white -tracking-[0.025em]">
-                    Get <em className="accent-serif">$10k</em> in payouts, or I keep coaching you until you&apos;ve <em className="accent-serif whitespace-nowrap">earned back</em> what you paid.
+                    Get <em className="accent-serif">$10k</em> in payouts, or I keep coaching you until you do.
                 </h1>
             </ContentContainer>
 
